@@ -25,3 +25,5 @@ Welcome to the webtest wiki!
 [聊天室war包](https://github.com/takeitup/webtest/blob/master/ChatRoom.war)
 
 [配置开发环境和运行环境说明、打包安装说明](https://github.com/takeitup/webtest/edit/master/配置开发环境和运行环境说明、打包安装说明)
+
+[操作说明](https://github.com/takeitup/webtest/blob/master/操作流程)
