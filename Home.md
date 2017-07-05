@@ -22,4 +22,4 @@ Welcome to the webtest wiki!
 
 [代码](https://github.com/takeitup/webtest/tree/master/ChatRoom)
 
-[聊天室war包](https://github.com/takeitup/webtest/tree/master/ChatRoom)
+[聊天室war包](https://github.com/takeitup/webtest/blob/master/ChatRoom.war)
